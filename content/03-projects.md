@@ -5,13 +5,18 @@
 
 ---
 
-## 1. 🏨 Hotel Management System (PMS) — Angular
+## 1. 🏨 Hotel Property Management System (PMS) — Angular
 
 **ประเภท:** งานบริษัท (ลูกค้าคือโรงแรม) | **Role:** Frontend / UI Developer | **Stack:** Angular, TypeScript, RxJS, Signals, SCSS | **รูปภาพประกอบ:** `public/images/project-pms.png`
 
 ### ภาพรวม / Overview
-**TH:** ระบบจัดการโรงแรมสำหรับให้โรงแรมใช้บริหารงานประจำวัน เช่น พนักงาน cashier บันทึกข้อมูลการจอง, check-in, ออกใบกำกับภาษี ฯลฯ
-**EN:** A property management system (PMS) used by hotels to run daily operations — cashiers record bookings, check-ins, issue tax invoices, and more.
+**TH:** ระบบจัดการโรงแรมสำหรับงานจองห้องพัก ตั้งเรตราคา จัดการแพ็กเกจ และออกใบกำกับภาษี
+
+**EN:** A property management system for hotel reservations, room rates, packages, and tax invoicing.
+
+**TH (การ์ดผลงาน):** พัฒนาการลงรายการค่าห้องตามเรตที่ตั้งไว้ รวมถึงตอนเปลี่ยนวันเข้าพัก และทำฟอร์มใบกำกับภาษีที่คำนวณ VAT และค่าบริการจากข้อมูล API
+
+**EN (Project card):** Implemented room-charge posting from configured rates, including changes to stay dates, and built invoice forms that calculate VAT and service charges from API data.
 
 ### สิ่งที่รับผิดชอบ / What I built (Frontend)
 - หน้า **Booking** — สร้าง/แก้ไขการจอง, calendar แบบ drag & drop, table/list
@@ -35,17 +40,23 @@
 
 ---
 
-## 2. 🛒 Water Park Ticket Ecommerce — React
+## 2. 🛒 Water Park Ticketing Platform — React
 
 **ประเภท:** งานบริษัท | **Role:** Frontend Developer | **Stack:** React, TypeScript | **รูปภาพประกอบ:** `public/images/project-ecommerce.png`
 
 ### ภาพรวม / Overview
-**TH:** เว็บขายตั๋วสวนน้ำ — เลือก package, ใส่ตะกร้า, ชำระเงินผ่าน 2C2P แล้วแสดงสถานะ success ให้ user
-**EN:** A water-park ticketing site — choose a package, add to cart, pay via the 2C2P gateway, then show the user a success status.
+**TH:** เว็บไซต์ซื้อตั๋วสวนน้ำสำหรับเลือกแพ็กเกจ ใส่ตะกร้า และชำระเงินออนไลน์
+
+**EN:** A water park ticketing site where customers select packages, add them to a cart, and pay online.
+
+**TH (การ์ดผลงาน):** พัฒนาตะกร้าและ checkout คำนวณยอดหลังใช้โค้ดส่วนลด เชื่อมต่อ 2C2P และแสดงสถานะหลังชำระเงิน
+
+**EN (Project card):** Built the cart and checkout, applied discount codes to order totals, and integrated 2C2P to accept payments and display the result.
 
 ### สิ่งที่รับผิดชอบ / What I built
 - Product/package page, Cart, Checkout, User login
 - จัดการตะกร้าด้วย session storage (เพิ่ม/ลดสินค้า)
+- เชื่อมโค้ดส่วนลดและจัดการการคำนวณราคา / Integrated discount codes and handled pricing calculations
 - เชื่อมต่อ payment gateway **2C2P** และ handle สถานะหลังชำระเงิน
 
 ### ความท้าทาย / Challenge
@@ -54,22 +65,23 @@
 
 ---
 
-## 3. 🏢 Business / Corporate Websites — Next.js
+## 3. 🏢 Business & Venue Websites — Next.js
 
 **ประเภท:** งานบริษัท (Smart Finder Co., Ltd.) | **Role:** Frontend Developer | **Stack:** Next.js, TypeScript | **รูปภาพประกอบ:** `public/images/project-corporate.png`
 
 ### ภาพรวม / Overview
-**TH:** เว็บไซต์เชิงธุรกิจ 2 ตัวที่พัฒนาด้วย Next.js
-1. เว็บนำเสนอ **ห้องพัก / ห้องสัมมนา** — แสดงรูปภาพ กิจกรรม และบริการของสถานที่
-2. เว็บ **บริการและผลิตภัณฑ์ของบริษัท** — นำเสนอกิจกรรมและบริการของ Smart Finder Co., Ltd.
+**TH:** เว็บไซต์ Next.js สองแห่ง แห่งหนึ่งสำหรับห้องพักและสถานที่จัดสัมมนา อีกแห่งสำหรับบริการและผลิตภัณฑ์ของบริษัท
 
-**EN:** Two business-facing websites built with Next.js:
-1. A site presenting **rooms / seminar venues** — showcasing photos, activities, and services
-2. A **company services & products** site presenting the company's offerings
+**EN:** One Next.js website presents accommodation and seminar venues. The other showcases company services and products.
+
+**TH (การ์ดผลงาน):** พัฒนาหน้าเว็บ responsive และฟีเจอร์จองห้องประชุมหรือสัมมนา เชื่อมต่อ API และดูแล SEO พื้นฐาน
+
+**EN (Project card):** Built responsive pages and meeting room booking features, integrated APIs, and handled basic SEO.
 
 ### สิ่งที่รับผิดชอบ / What I built
 - พัฒนา UI/หน้าเว็บด้วย Next.js, จัด layout นำเสนอเนื้อหา/รูปภาพ
-- เน้นการแสดงผลที่สวยงาม responsive และโหลดเร็ว (SSR/SSG)
+- พัฒนาหน้า responsive โดยใช้ SSR/SSG ตามลักษณะของหน้า
+- พัฒนาฟีเจอร์จองห้องประชุมหรือสัมมนา เชื่อมต่อ API และดูแล SEO พื้นฐาน
 
 > หมายเหตุ: บนเว็บ portfolio สาธารณะให้เลี่ยงชื่อบริษัท/ลูกค้าตามที่เจ้าของสั่ง
 
@@ -80,10 +92,13 @@
 **ประเภท:** โปรเจคส่วนตัว | **Stack:** Next.js | **สร้างร่วมกับ AI** | **รูปภาพประกอบ:** `public/images/project-lifeos.png`
 
 ### ภาพรวม / Overview
-**TH:** แอปจัดการชีวิตส่วนตัว (LifeOS) — ดู routine ตัวเอง, จัดการเรื่องการชำระเงิน/ค่าใช้จ่ายต่างๆ พัฒนาด้วย Next.js โดยใช้ AI ช่วยเขียน เป็นการฝึกใช้ AI ทำงานจริงและทดลอง Next.js
-**EN:** A personal "life operating system" — track daily routines and manage payments/expenses. Built with Next.js, developed with heavy AI assistance — a hands-on way to practice AI-driven development and Next.js.
+**TH:** แอปส่วนตัวสำหรับติดตามกิจวัตรและจัดการค่าใช้จ่าย
 
-> จุดเด่น: แสดงให้เห็นความสามารถในการ **ใช้ AI สร้างของจริง** (เชื่อมกับ `04-ai-expertise.md`)
+**EN:** A personal app for tracking daily routines and managing expenses.
+
+**TH (การ์ดผลงาน):** พัฒนาด้วย Next.js เพื่อฝึกสร้างแอปของตัวเอง โดยใช้ AI ช่วยร่างและปรับโค้ด
+
+**EN (Project card):** Built with Next.js as a hands-on project, using AI to help draft and refine code.
 
 ---
 

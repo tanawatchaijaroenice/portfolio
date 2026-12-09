@@ -1,33 +1,29 @@
-# AI-Augmented Engineering — ทักษะการทำงานร่วมกับ AI
+# AI-Assisted Development — การใช้ AI ช่วยพัฒนา
 
-> ใช้สำหรับ section: **expertise** (highlight block) หรือ section ใหม่แยกต่างหาก
-> นี่คือ **จุดขายเด่น** — แสดงความเป็น "AI-augmented engineer" ที่บริษัทยุคนี้ตามหา
+> ใช้สำหรับ section: **ai**
 
-## หัวข้อหลัก / Headline
-**TH:** ใช้ AI เป็นเครื่องมือทำงานอย่างเป็นระบบ ไม่ใช่แค่ถาม-ตอบ
-**EN:** I use AI as a systematic engineering tool — not just Q&A.
+## หัวข้อหลัก / Heading
 
-## เครื่องมือ / Tools
-- **Claude** (Anthropic) — coding assistance & agentic workflows
-- **Gemini** (Google) — multimodal analysis & logic verification
-- **Codex** (OpenAI) — code completion & code translation
+**TH:** การใช้ AI ช่วยพัฒนา
+
+**EN:** AI-Assisted Development
+
+**TH:** ผมใช้ Claude Code, Codex และ Gemini ช่วยพัฒนา แก้บั๊ก ค้นข้อมูลทางเทคนิค และตรวจโค้ด ผมตรวจผลกับโค้ดและข้อกำหนดของงานก่อนนำข้อเสนอไปใช้
+
+**EN:** I use Claude Code, Codex, and Gemini for development, debugging, technical research, and code review. I check suggestions against the code and requirements before applying them.
 
 ## วิธีใช้งานจริง / How I use AI
-1. **เร่งงาน / Scaffold** — ให้ AI ร่าง component/function แล้วปรับต่อ
-2. **Debug / หา root cause** — ใช้ AI ช่วยไล่ bug และวิเคราะห์ error
-3. **ออกแบบ / ปรึกษา architecture** — ถามแนวทาง, review โค้ด, best practice
-4. **Prompt engineering & agent ที่เป็นระบบ** — วาง prompt และใช้ AI agent ทำงานหลายขั้นตอนต่อเนื่อง
-5. **สร้าง reusable skill files** — สร้างไฟล์ skill ที่นำกลับมาใช้ซ้ำได้
-6. **สร้าง knowledge base ของฟีเจอร์** — เขียน knowledge base ของแต่ละฟีเจอร์เพื่อให้ทำงานต่อ/ต่อยอดได้
-7. **วาง action plan ให้ AI ลงมือได้แม่นยำ** — แตกงานเป็นแผนให้ AI execute ได้อย่างแม่นยำ
 
-## EN summary (สำหรับ resume)
-> AI-augmented frontend engineer. I integrate AI tools (Claude, Gemini, Codex) systematically into my workflow: scaffolding, root-cause debugging, architecture consulting, and prompt engineering. I build reusable AI "skills," per-feature knowledge bases, and structured action plans so AI agents can execute reliably — turning AI from a chat assistant into a dependable part of my engineering process.
+| TH | EN |
+| :--- | :--- |
+| ร่างโค้ดเริ่มต้น / ร่างคอมโพเนนต์หรือฟังก์ชันก่อนปรับให้เข้ากับโค้ดเดิม | Code Scaffolding / Draft components or functions and adapt them to the existing codebase. |
+| วิเคราะห์ต้นเหตุของบั๊ก / ใช้ข้อความ error และโค้ดช่วยตั้งสมมติฐาน แล้วตรวจด้วยการทดสอบ | Root-Cause Debugging / Use errors and code to form hypotheses, then check them with tests. |
+| ค้นข้อมูลทางเทคนิค / สำรวจแนวทางและตรวจรายละเอียดกับเอกสารอ้างอิง | Technical Research / Explore options and verify details against documentation. |
+| ตรวจโค้ด / ใช้ข้อเสนอแนะจาก AI ช่วยตรวจ logic และกรณีที่อาจตกหล่น | Code Review / Use AI feedback to check logic and look for missed edge cases. |
+| คำสั่งที่ใช้ซ้ำได้ / บันทึกขั้นตอนและบริบทของฟีเจอร์ไว้ใช้กับงานซ้ำ | Reusable Skills / Save recurring workflows and feature context for future tasks. |
+| วางแผนก่อนลงมือ / แบ่งงานเป็นขั้นตอนพร้อมวิธีตรวจผลในแต่ละช่วง | Implementation Planning / Break work into steps and define how to verify each one. |
 
-## ประสบการณ์ AI ในโปรดักต์ / AI in products
-- เคยลองเรียก **LLM API** ในโปรเจคตัวเอง/ทดลอง
-- พัฒนา side project (LifeOS, Next.js) ร่วมกับ AI ตั้งแต่ต้นจนจบ
+## โปรเจกต์ส่วนตัว / Personal Projects
 
-## จุดที่ทำให้ต่าง / Why this matters
-**TH:** ผมไม่ได้ใช้ AI แค่ generate โค้ดมั่วๆ — ผมวางระบบให้ AI ทำงานแม่นยำ ตรวจสอบผลลัพธ์ด้วยหลักการ root-cause เดียวกับที่ใช้ debug ทำให้ได้ทั้งความเร็วและคุณภาพ
-**EN:** I don't just let AI generate code blindly — I build the scaffolding (skills, knowledge bases, action plans) that makes AI output accurate, and I verify results with the same root-cause discipline I use for debugging. That gives me both speed and quality.
+- ทดลองเรียก LLM API / Experimented with an LLM API.
+- ใช้ AI ช่วยร่างและปรับโค้ดใน LifeOS ซึ่งพัฒนาด้วย Next.js / Used AI to draft and refine code for LifeOS, a Next.js app.

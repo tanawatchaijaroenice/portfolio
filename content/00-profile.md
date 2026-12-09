@@ -11,7 +11,7 @@
 | รูปภาพโปรไฟล์ / Profile Image | `public/images/hero-profile.png` |
 | วันเกิด / Date of birth | 4 มกราคม 2542 (4 Jan 1999) — อายุ 27 |
 | ตำแหน่งปัจจุบัน / Current title | Front-End Developer |
-| ระดับ / Level | Mid-level (ประสบการณ์ 4 ปี - คำนวณแบบ Dynamic บนเว็บ) |
+| ระดับ / Level | Mid-level (ประสบการณ์กว่า 4 ปี ณ ธันวาคม 2026 / Over 4 years as of December 2026) |
 | เป้าหมาย / Target role | Frontend Developer (เน้น Angular) |
 | ที่อยู่ / Location | นนทบุรi (บางกระสอ) / Nonthaburi, Thailand |
 | สถานะ / Status | กำลังทำงานประจำ — เปิดรับโอกาสใหม่ / Currently employed, open to new opportunities |
@@ -29,25 +29,27 @@
 
 ## Tagline (ประโยคแนะนำตัว — hero)
 
-**TH:** Frontend Developer ที่แก้ปัญหาถึงต้นตอ — วิเคราะห์ก่อนลงมือ เปลี่ยน business logic ที่ซับซ้อนให้เป็น UI ที่เชื่อถือได้
+**Hero label (TH/EN):** ANGULAR & TYPESCRIPT · ENTERPRISE WEB APPS
 
-**EN:** Frontend Developer who solves problems at the root — analyze first, then build. I turn complex business logic into reliable, maintainable UI.
+**TH:** ผมพัฒนาหน้าเว็บให้พนักงานโรงแรมใช้จัดการการจอง ตั้งเรตห้อง ลงรายการค่าห้อง และออกใบกำกับภาษี
 
-### ตัวเลือก tagline สั้นกว่า (สำหรับ hero ใหญ่ๆ)
-- TH: "แก้ที่ต้นเหตุ ไม่ใช่แค่ปลายเหตุ"
-- EN: "I fix the cause, not just the symptom."
+**EN:** I build frontend workflows for hotel staff, from managing reservations and room rates to posting room charges and issuing tax invoices.
+
+## ข้อความส่วนติดต่อ / Contact Intro
+
+**TH:** ผมเปิดรับงาน Frontend Developer ที่ได้ใช้ Angular และเรียนรู้โจทย์ธุรกิจใหม่ ๆ ติดต่อผมได้ตามช่องทางด้านล่าง
+
+**EN:** I’m open to frontend developer roles where I can work with Angular and learn a new business domain. You can reach me through the channels below.
 
 ## About (ย่อหน้าแนะนำตัว)
 
 **TH:**
-ผมเป็น Frontend Developer ที่เชี่ยวชาญ Angular และโฟกัสกับงานที่มี business logic ซับซ้อน เช่น ระบบจัดการโรงแรม (PMS) — การคำนวณ tax/VAT/service, การ posting ค่าห้องตาม rate ที่ตั้งไว้ และการจัดการ state ของฟอร์มที่ซับซ้อน
-นิสัยการทำงานของผมคือ "คิดก่อนพูด วิเคราะห์ก่อนลงมือ" เวลาเจอบั๊กผมจะไล่หาต้นตอที่แท้จริงก่อนเสมอ ไม่ได้แก้แค่จุดที่แดง เพื่อให้แก้แล้วยั่งยืน
-ผมเป็นคนค่อนข้าง introvert ชอบวิเคราะห์ข้อมูลก่อนตัดสินใจ ปรับตัวเข้ากับงานได้ดี และตื่นเต้นกับการได้เรียนรู้สิ่งใหม่ ฟีเจอร์ใหม่ และความท้าทายใหม่ๆ เสมอ
+ผมทำงานเป็น Frontend Developer มากกว่า 4 ปี ใช้ Angular และ TypeScript เป็นหลัก และมีประสบการณ์ทำเว็บขายตั๋วด้วย React และเว็บไซต์ธุรกิจด้วย Next.js งานหลักของผมคือพัฒนาฟีเจอร์ที่มีเงื่อนไขทางธุรกิจซับซ้อน เชื่อมต่อ REST API หาและแก้ต้นเหตุของปัญหาบน production และปรับประสิทธิภาพหน้าเว็บ ผมสนใจเรียนรู้เพิ่มเติมเรื่อง backend และสถาปัตยกรรมซอฟต์แวร์ และอยากนำประสบการณ์ไปใช้กับธุรกิจประเภทอื่น
 
 **EN:**
-I'm a Frontend Developer specializing in Angular, focused on products with complex business logic — like hotel management systems (PMS) involving tax/VAT/service calculations, room-charge posting based on configured rates, and complex form state management.
-My working style is "think before I speak, analyze before I act." When I hit a bug, I trace the true root cause rather than patching the visible symptom, so fixes are sustainable.
-I'm an introvert who likes to analyze before deciding, adapts quickly, and gets genuinely excited about learning new things, building new features, and taking on new challenges.
+I'm a frontend developer with over four years of professional experience. I work primarily with Angular and TypeScript and have also built ticketing and business websites with React and Next.js. My work includes implementing complex business workflows, integrating REST APIs, tracing production issues to their root cause, and improving frontend performance. I'm interested in deepening my backend and software architecture knowledge and working in new business domains.
+
+**Meta description (EN):** Frontend developer focused on Angular and TypeScript, with experience in hotel management systems, React ticketing, and Next.js business websites.
 
 ## การศึกษา / Education
 

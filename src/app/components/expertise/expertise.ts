@@ -12,12 +12,12 @@ export class Expertise {
   protected readonly lang = inject(LanguageService);
 
   isSvgIcon(skill: string): boolean {
-    return ['Claude', 'Gemini', 'Codex'].includes(skill);
+    return ['Claude Code', 'Gemini', 'Codex'].includes(skill);
   }
 
   getSvgIconUrl(skill: string): string {
     const map: Record<string, string> = {
-      'Claude': 'images/claude-logo.png',
+      'Claude Code': 'images/claude-logo.png',
       'Gemini': 'https://cdn.simpleicons.org/googlegemini/8ab4f8',
       'Codex': 'images/codex-logo.png'
     };
@@ -39,13 +39,13 @@ export class Expertise {
       'App Router': 'devicon-nextjs-plain',
       'Server Components': 'devicon-nextjs-plain',
       'Server Actions': 'devicon-nextjs-plain',
-      'REST API (พื้นฐาน)': 'devicon-postman-plain colored',
-      'REST API (basic)': 'devicon-postman-plain colored',
-      'Node.js (พื้นฐาน)': 'devicon-nodejs-plain colored',
-      'Node.js (basic)': 'devicon-nodejs-plain colored',
+      'REST API Integration': 'devicon-postman-plain colored',
+      'C#/.NET (ช่วยดูแล API)': 'devicon-dotnetcore-plain colored',
+      'C#/.NET (API maintenance)': 'devicon-dotnetcore-plain colored',
+      'Node.js / Express (พื้นฐาน)': 'devicon-nodejs-plain colored',
+      'Node.js / Express (basic)': 'devicon-nodejs-plain colored',
       'Prisma': 'devicon-prisma-original colored',
-      'SQL (พื้นฐาน)': 'devicon-mysql-original colored',
-      'SQL (basic)': 'devicon-mysql-original colored',
+      'MySQL': 'devicon-mysql-original colored',
       'Git': 'devicon-git-plain colored',
       'Git Workflow': 'fa-solid fa-code-branch colored'
     };

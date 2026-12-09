@@ -14,19 +14,19 @@ export class Ai {
   getPointTitle(index: number): string {
     const isTh = this.lang.lang() === 'th';
     const titles = isTh ? [
-      'Scaffold รวดเร็ว',
-      'Debug คมชัด',
-      'ปรึกษา Architecture',
-      'ใช้งาน Systematic Agents',
-      'สะสม Knowledge Base',
-      'วาง Action Plan แม่นยำ'
+      'ร่างโค้ดเริ่มต้น',
+      'วิเคราะห์ต้นเหตุของบั๊ก',
+      'ค้นข้อมูลทางเทคนิค',
+      'ตรวจโค้ด',
+      'คำสั่งที่ใช้ซ้ำได้',
+      'วางแผนก่อนลงมือ'
     ] : [
-      'Rapid Scaffolding',
+      'Code Scaffolding',
       'Root-Cause Debugging',
-      'Architecture Consulting',
-      'Systematic AI Agents',
-      'Knowledge Base Curation',
-      'Structured Action Plans'
+      'Technical Research',
+      'Code Review',
+      'Reusable Skills',
+      'Implementation Planning'
     ];
     return titles[index] || 'AI Capability';
   }

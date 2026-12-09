@@ -6,7 +6,13 @@
 ## ตำแหน่งปัจจุบัน / Current Role
 
 **Front-End Developer** — Smart Finder Co., Ltd. _(เว็บ portfolio: แสดงเป็น "Software House")_
-ช่วงเวลา: **2022 – ปัจจุบัน** (ประสบการณ์ 3+ ปี)
+ช่วงเวลา: **2022 – ปัจจุบัน** (ประสบการณ์กว่า 4 ปี ณ ธันวาคม 2026)
+
+### ข้อความบนเว็บ / Experience & Education
+
+**TH:** ดูแล frontend ของระบบโรงแรมด้วย Angular เมื่อระบบจองหรือยอดคำนวณมีปัญหาบน production ผมตรวจทั้งเงื่อนไขใน UI และข้อมูลจาก API ผมยังปรับการแสดงผลตารางข้อมูลขนาดใหญ่และทดสอบ regression กับ QA ก่อน release
+
+**EN:** I maintain the Angular frontend of a hotel PMS and trace production issues in bookings and pricing across UI logic and API data. I’ve also improved large-table rendering and work with QA on regression tests before releases.
 
 ### บทบาท / Role
 - ดูแล **UI ทั้งหมด** ของฟีเจอร์ที่รับผิดชอบ — UI logic, form, state management
@@ -20,15 +26,21 @@
 - ออกแบบและ implement business logic ฝั่ง UI ที่ซับซ้อน (การคำนวณภาษี, ค่าห้อง, package/voucher)
 - handle การเชื่อมต่อ REST API, จัดการ state, debug หา root cause
 - ประสานงานกับทีม backend/API เมื่อพบปัญหาว่าเป็นที่ data หรือ UI
+- วิเคราะห์และแก้ปัญหาบน production ในระบบจอง คำนวณราคา และงานปฏิบัติการโรงแรม รวมถึงปรับประสิทธิภาพการแสดงผลตารางข้อมูลขนาดใหญ่
+- ทำงานร่วมกับนักพัฒนาและ QA เพื่อทดสอบ regression และช่วยเตรียม release และ deployment
+- ช่วยดูแล API และ business logic ฝั่ง C#/.NET เป็นครั้งคราว
 
 ### EN summary
-**Front-End Developer** — Smart Finder Co., Ltd. (2022 – present, 3+ years) *(public site: "a software house")*
+**Front-End Developer** — Smart Finder Co., Ltd. (2022 – present, over four years as of December 2026) *(public site: "a software house")*
 - Build large-scale web apps with Angular (hotel PMS), Next.js (business/corporate sites), and React (e-commerce ticketing)
 - Own the entire UI of assigned features — UI logic, forms, state management
 - Work in 3–5 person teams; mentor 1 junior developer (guidance on low-impact fixes and extending existing code)
 - Build complex client-side business logic (tax/room-charge/package calculations)
 - Integrate REST APIs, manage state, and debug to root cause
 - Coordinate with the backend/API team to isolate whether issues are data- or UI-side
+- Resolve production issues in reservation, pricing, and hotel operations workflows, and improve large table rendering
+- Collaborate with developers and QA on regression testing and support releases and deployments
+- Occasionally maintain C#/.NET APIs and business logic
 
 ## การศึกษา / Education
 - **ป.ตรี เทคโนโลยีสารสนเทศ (IT)** — มหาวิทยาลัยราชภัฏเชียงราย, จบปี 2022 / B.Sc. IT, Chiang Rai Rajabhat University
